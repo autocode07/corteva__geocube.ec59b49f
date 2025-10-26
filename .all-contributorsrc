@@ -1,0 +1,135 @@
+{
+  "projectName": "rioxarray",
+  "projectOwner": "corteva",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": [
+    "AUTHORS.rst"
+  ],
+  "imageSize": 100,
+  "commit": true,
+  "commitConvention": "none",
+  "contributors": [
+    {
+      "login": "snowman2",
+      "name": "Alan D. Snow",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/8699967?v=4",
+      "profile": "https://www.linkedin.com/in/alan-snow-55bb8726/",
+      "contributions": [
+        "code",
+        "ideas",
+        "question",
+        "bug",
+        "doc",
+        "example",
+        "maintenance",
+        "review",
+        "test"
+      ]
+    },
+    {
+      "login": "alfredoahds",
+      "name": "Alfredo Delos Santos",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/16520854?v=4",
+      "profile": "https://github.com/alfredoahds",
+      "contributions": [
+        "ideas",
+        "review"
+      ]
+    },
+    {
+      "login": "justingruca",
+      "name": "Justin Gruca",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/32334907?v=4",
+      "profile": "https://github.com/justingruca",
+      "contributions": [
+        "review"
+      ]
+    },
+    {
+      "login": "JWCook",
+      "name": "Jordan Cook",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/419936?v=4",
+      "profile": "https://github.com/JWCook",
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
+      "login": "LiamRMoore",
+      "name": "LiamRMoore",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/32279503?v=4",
+      "profile": "https://github.com/LiamRMoore",
+      "contributions": [
+        "code",
+        "test"
+      ]
+    },
+    {
+      "login": "12rambau",
+      "name": "Rambaud Pierrick",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/12596392?v=4",
+      "profile": "https://12rambau.github.io/web-resume/",
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
+      "login": "mwtoews",
+      "name": "Mike Taves",
+      "avatar_url": "https://avatars.githubusercontent.com/u/895458?v=4",
+      "profile": "https://sites.google.com/site/mwtoews/",
+      "contributions": [
+        "code",
+        "doc",
+        "maintenance"
+      ]
+    },
+    {
+      "login": "BENR0",
+      "name": "BENR0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12115839?v=4",
+      "profile": "https://github.com/BENR0",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "Kirill888",
+      "name": "Kirill Kouzoubov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1428024?v=4",
+      "profile": "https://github.com/Kirill888",
+      "contributions": [
+        "review"
+      ]
+    },
+    {
+      "login": "Zionett",
+      "name": "Sangzi Liang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9539198?v=4",
+      "profile": "https://github.com/Zionett",
+      "contributions": [
+        "review"
+      ]
+    },
+    {
+      "login": "raybellwaves",
+      "name": "Ray Bell",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17162724?v=4",
+      "profile": "https://sites.google.com/view/raybellwaves/home",
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
+      "login": "baloola",
+      "name": "Mussab Abdalla",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28819736?v=4",
+      "profile": "https://github.com/baloola",
+      "contributions": [
+        "doc"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7
+}
